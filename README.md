@@ -24,23 +24,17 @@ https://github.com/api133/api133/blob/main/README.md
 |:---|:---|
 | HTML | Git |
 | CSS | GitHub |
-| JavaScript | VS Code |
+| VS Code |
 | Python | Godot |
 
 ---
 
-### `GITHUB`
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=api1333&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999&icon_color=ffffff)](https://github.com/api1333)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=api1333&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=999999)](https://github.com/api1333)
-
----
 
 ### `CONTACT`
 
 - GitHub: [@api1333](https://github.com/api1333)
-
+- Whatsapp: 34992317595
+- Email: matheusamaralmatos@gmail.com
 ---
 
 <sub>© 2026 · Matheus · Built with curiosity.</sub>
